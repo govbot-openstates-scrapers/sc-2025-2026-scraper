@@ -1,0 +1,14 @@
+{
+  "2026-12-07": {
+    "warning_count": 4,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "16:39:05 WARNING openstates: No bill detail container found for https://www.scstatehouse.gov/billsearch.php?billnumbers=4415&session=126&summary=B",
+      "16:39:05 WARNING openstates: No bill detail container found for https://www.scstatehouse.gov/billsearch.php?billnumbers=4417&session=126&summary=B",
+      "16:39:05 WARNING openstates: No bill detail container found for https://www.scstatehouse.gov/billsearch.php?billnumbers=4418&session=126&summary=B"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
+  }
+}
